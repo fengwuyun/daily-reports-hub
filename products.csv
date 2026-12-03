@@ -190,3 +190,6 @@
 2026-12-02,instagram-agent-skill,编码 agent 技能包,开源免费(MIT),跨平台(Claude Code/Cursor/Codex),主推,13 个技能跑短视频全流程：26 钩子公式打分、按 165wpm 排时间轴、125 字符信息流预览、去零宽字符+154 套路词的 humanizer；作者公开 AUC 0.83 抓坏钩子 / 0.56 挑不出好钩子,https://github.com/Jakeschincariol/instagram-agent-skill
 2026-12-02,hallmark,AI 设计技能,开源免费,跨平台(Claude Code/Cursor/Codex/OpenCode),主推,治「AI 生成的页面长得一样」：50 套主题材质+755 张开放许可照片+Floor/Reflex/Finish 三层门控；作者为 Together AI 开发者关系负责人,https://github.com/Nutlope/hallmark
 2026-12-02,Strata,本地推理引擎,开源免费,Windows/Linux,备选,Qwen3.8-Flash-Next 一键装进消费级机器，本机 localhost 起 OpenAI/Anthropic 双格式端点；太新、star 数与增幅口径矛盾,https://github.com/Niko1221/Strata
+2026-12-03,QuixiAI/nvdriver,Linux GPU 驱动替代,开源免费,Linux,主推,换掉 NVIDIA 专有驱动：解锁 NVENC 会话上限/BAR1/PCIe P2P，V100 HBM2 带宽 +26.2%；仅 Linux,https://github.com/QuixiAI/nvdriver
+2026-12-03,Astral ty,Python 类型检查器,开源免费,Windows/macOS/Linux,主推,Rust 单二进制；OpenAI 导入后检查快 24 倍、内存 -73%；1.0 刚发插件生态不兼容,https://github.com/astral-sh/ty
+2026-12-03,CellGemma,生物基础模型,开源免费(Apache 2.0),单卡 GPU,备选,预测细胞对药物/CRISPR 干预反应；DeepMind 公司作品，32/32 基准为自报,https://news.qq.com/rain/a/20261202A05AK200
