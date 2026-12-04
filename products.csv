@@ -193,3 +193,6 @@
 2026-12-03,QuixiAI/nvdriver,Linux GPU 驱动替代,开源免费,Linux,主推,换掉 NVIDIA 专有驱动：解锁 NVENC 会话上限/BAR1/PCIe P2P，V100 HBM2 带宽 +26.2%；仅 Linux,https://github.com/QuixiAI/nvdriver
 2026-12-03,Astral ty,Python 类型检查器,开源免费,Windows/macOS/Linux,主推,Rust 单二进制；OpenAI 导入后检查快 24 倍、内存 -73%；1.0 刚发插件生态不兼容,https://github.com/astral-sh/ty
 2026-12-03,CellGemma,生物基础模型,开源免费(Apache 2.0),单卡 GPU,备选,预测细胞对药物/CRISPR 干预反应；DeepMind 公司作品，32/32 基准为自报,https://news.qq.com/rain/a/20261202A05AK200
+2026-12-04,Nod,桌面个人 agent,开源免费(Apache 2.0),macOS/Windows 11(WSL2)/Linux,主推,自带隔离 Linux 容器与独立 Chromium 浏览器；网页/邮件/文件一律标为不可信输入、写操作须服务端校验器找到依据才放行、付款步骤强制人工确认；单周 +2709 星；n8n 公司作品且 678 次测试为自报,https://github.com/n8n-io/nod
+2026-12-04,Constellation,MCP 最小权限层,开源免费,跨平台(Docker+Go),主推,每个服务一个 sat 小盒子：只放行白名单工具、可限定账号或仓库、可逐次批准、凭证存系统钥匙串；覆盖 130+ 服务；README 明确它不 sandbox 助手本身,https://news.ycombinator.com/item?id=50731471
+2026-12-04,ArchLang,户型描述语言,开源免费(MIT),跨平台(SVG/PDF/DXF/PNG),备选,文本写户型、编译出带尺寸图纸并检查可达性（如 W_ROOM_DISCONNECTED）；同一文本出同一图、可进 git；197 stars、不做 BIM 与报建图,https://freewares.org/blog/archlang-review-describe-a-floor-plan-as-code-get-a-dimensioned-drawing-and-a-built-in-checker
